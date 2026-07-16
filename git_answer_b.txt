@@ -1,0 +1,6 @@
+Answer B. 
+
+Commit frequently with clear messages so that changes are easy to track and understand.
+Create separate branches for new features or fixes instead of working directly on the main branch.
+This helps keep the main code stable.
+Pull the latest changes before starting work to avoid conflicts with other team members' updates.
